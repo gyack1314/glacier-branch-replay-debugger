@@ -1,0 +1,53 @@
+{
+  "retention_events": 10,
+  "trace": [
+    {
+      "id": "m1",
+      "time": 0,
+      "series": "melt",
+      "value": 5
+    },
+    {
+      "id": "s1",
+      "time": 4,
+      "series": "surface",
+      "value": -2
+    },
+    {
+      "id": "s2",
+      "time": 6,
+      "series": "surface",
+      "value": 8
+    },
+    {
+      "id": "m2",
+      "time": 6,
+      "series": "melt",
+      "value": 0
+    }
+  ],
+  "branch_edits": [
+    {
+      "id": "m1",
+      "replace": 0
+    },
+    {
+      "id": "s1",
+      "replace": 2
+    },
+    {
+      "id": "m2",
+      "replace": -1
+    }
+  ],
+  "breakpoints": [
+    [
+      "retreat.ice",
+      11
+    ],
+    [
+      "branch.ice",
+      6
+    ]
+  ]
+}
